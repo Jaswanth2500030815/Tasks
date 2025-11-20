@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bite - Modern Restaurant</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="#" class="logo-link">
+                <img src="https://in.images.search.yahoo.com/images/view;_ylt=Awr1Qjl7WR1p1sIIDNm9HAx.;_ylu=c2VjA3NyBHNsawNpbWcEb2lkA2NjNjBkYzYzOWIzY2E4ZTU5YWEzMmQ2MmMxNjc3OTM1BGdwb3MDMQRpdANiaW5n?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dreststurant%2Blogo%26type%3DE210IN826G0%26fr%3Dmcafee%26fr2%3Dpiv-web%26tab%3Dorganic%26ri%3D1&w=2048&h=1152&imgurl=graphicsfamily.com%2Fwp-content%2Fuploads%2Fedd%2F2023%2F02%2FRestaurant-Logo-Design-2-2048x1152.jpg&rurl=https%3A%2F%2Fgraphicsfamily.com%2Fdownloads%2Frestaurant-logo-design%2F&size=224KB&p=reststurant+logo&oid=cc60dc639b3ca8e59aa32d62c1677935&fr2=piv-web&fr=mcafee&tt=Restaurant+Logo+Design+%E2%80%93+GraphicsFamily&b=0&ni=21&no=1&ts=&tab=organic&sigr=_ZgP2reBHYpZ&sigb=ZuJGT3ceHO0x&sigi=yl7.FURrsagJ&sigt=4p2avrYGaw8e&.crumb=jpRnLCGD1SN&fr=mcafee&fr2=piv-web&type=E210IN826G0" alt="Tasty Bite Restaurant Logo" class="logo-img">
+            </a>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact & Book</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Where Every Meal is a Celebration.</h1>
+            <p>Experience the finest blend of fresh ingredients and exquisite flavors at Tasty Bite.</p>
+            <a href="#contact" class="btn">Book Your Table</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>Our Story</h2>
+        <p class="story-text">
+            Established on a passion for authentic global cuisine, Tasty Bite is committed to providing a memorable dining experience. We source local produce and use time-honored techniques to bring you dishes that truly satisfy.
+        </p>
+    </section>
+
+    <section id="menu" class="container menu-section">
+        <h2>Our Signature Dishes</h2>
+        <div class="menu-grid">
+            
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Dish+1" alt="Classic Pasta Dish">
+                <h3>Signature Classic Pasta</h3>
+                <p>Creamy sauce, fresh herbs, and homemade fettuccine. A timeless favorite.</p>
+                <span class="price">$18.99</span>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Dish+2" alt="Spicy Curry">
+                <h3>Spicy Green Curry</h3>
+                <p>Authentic Thai green curry with coconut milk, vegetables, and your choice of protein.</p>
+                <span class="price">$16.50</span>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Dish+3" alt="Decadent Dessert">
+                <h3>Decadent Chocolate Lava Cake</h3>
+                <p>A warm, gooey chocolate cake served with vanilla bean ice cream.</p>
+                <span class="price">$9.00</span>
+            </div>
+        </div>
+        <p class="full-menu-link">
+            <a href="#" class="btn view-full-menu">View Full Menu</a>
+        </p>
+    </section>
+    <section id="contact" class="container">
+        <h2>Contact & Reservations</h2>
+        <p class="contact-text">
+            Call us at (555) 123-4567 or fill out the form below to book your table.
+        </p>
+        
+        <form class="reservation-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="date">Date & Time</label>
+                <input type="datetime-local" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+                <label for="guests">Guests</label>
+                <input type="number" id="guests" name="guests" min="1" max="10" required>
+            </div>
+           <div class="form-group">
+                <label for="table number">booking table <table></table></label>
+                <input type="table reservation" id="reservation" name="members" min="1" max="75" required>
+            </div>
+            <button type="submit" class="btn submit-btn">Submit Reservation</button>
+        </form>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Tasty Bite Restaurant. All rights reserved.</p>
+        <div>
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+</body>
+</html>

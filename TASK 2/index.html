@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Product Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <!--
+    ==============================================
+    Title      : Task 2 — Responsive Product Gallery
+    Objective  : Build a responsive, accessible product grid
+    Author     : <Your Name / Roll No.>
+    Notes      : Uses CSS Grid with auto-fit/minmax and inline SVG images
+    ==============================================
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="title">Featured Products</h1>
+    <p class="subtitle">Clean, colorful, and truly responsive cards</p>
+  </header>
+
+  <main>
+    <!-- Responsive Grid -->
+    <section class="gallery container" aria-label="Products">
+      <!-- Card 1 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="800" height="600" loading="lazy"
+             alt="Leather Wallet placeholder image"
+            <img src="https://sp.yimg.com/ib/th?id=OPAC.Mdu2%2b2sNiyHOJg474C474&o=5&pid=21.1&w=160&h=105"
+        <h3 class="name">Leather Wallet</h3>
+        <p class="desc">Hand-stitched wallet with RFID protection.</p>
+        <div class="meta">
+          <span class="price">₹1,299</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="800" height="600" loading="lazy"
+             alt="Backpack placeholder image"
+             src="https://m.media-amazon.com/images/I/71MY9SkYAYL._AC_SL1500_.jpg"
+        <h3 class="name">Backpack</h3>
+        <p class="desc">Minimal backpack for daily commute.</p>
+        <div class="meta">
+          <span class="price">₹2,499</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="800" height="600" loading="lazy"
+             alt="Sunglasses placeholder image"
+             src="https://tse4.mm.bing.net/th/id/OIP.rHg2myihndAlsN4BSRy0LQHaDa?pid=Api&P=0&h=180"
+        <h3 class="name">Sunglasses</h3>
+        <p class="desc">UV400 protection eyewear.</p>
+        <div class="meta">
+          <span class="price">₹799</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="800" height="600" loading="lazy"
+             alt="Watch placeholder image"
+             src="https://tse3.mm.bing.net/th/id/OIP.g19jKBylfpuMDMh66hZXpQHaE3?pid=Api&P=0&h=180"
+        <h3 class="name">Classic Watch</h3>
+        <p class="desc">Stainless steel with leather strap.</p>
+        <div class="meta">
+          <span class="price">₹4,999</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="800" height="600" loading="lazy"
+             alt="Shoes placeholder image"
+             src="https://tse3.mm.bing.net/th/id/OIP.nv4QE-w8tu6pNa7qu2PNhwHaHa?pid=Api&P=0&h=180"
+        <h3 class="name">Running Shoes</h3>
+        <p class="desc">Breathable mesh design.</p>
+        <div class="meta">
+          <span class="price">₹3,199</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="card" tabindex="0">
+        <img class="thumb"
+             width="800" height="600" loading="lazy"
+             alt="Belt placeholder image"
+             <image src="https://sp.yimg.com/ib/th?id=OPAC.d%2fdsdS9MW1VQbA474C474&o=5&pid=21.1&w=160&h=105"
+        <h3 class="name">Leather Belt</h3>
+        <p class="desc">Full-grain leather with metal buckle.</p>
+        <div class="meta">
+          <span class="price">₹899</span>
+          <a href="#" class="btn">View</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="y"></span> Your Brand</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
